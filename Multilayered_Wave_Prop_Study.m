@@ -1,4 +1,5 @@
 function Multilayered_Wave_Prop_Study()
+% Author: Ansh Atul Mishra
 % LAYERED_WAVE_GUI_4X4
 % GUI + 4x4 Thomson-Haskell transfer-matrix solver for 2D plane-strain,
 % isotropic elastic multilayer response problems.
@@ -22,8 +23,7 @@ function Multilayered_Wave_Prop_Study()
 %     - viscoelastic damping / complex material constants
 %     - anisotropic layers
 %   Those can be added later.
-%
-% Author: OpenAI (structured from user's original reduced 2x2 code request)
+%% ------------------- Code Begins Here ------------------- 
 
     clc;
 
